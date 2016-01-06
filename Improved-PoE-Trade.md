@@ -6,3 +6,11 @@ At the moment the UserScript adds small buttons to the search results of popular
 
 ## What does it actually do?
 It uses Javascript to hide certain parts of the original HTML-template. No data will be removed.
+
+## Requirements
+Userscript extension for your browser. I'm using Tampermonkey.
+
+## Download
+If you meet the requirements you can just install this script by using this link:
+
+[https://github.com/Sefriol/ImpPoETrade/raw/master/ImPoeTrade.user.js](https://github.com/Sefriol/ImpPoETrade/raw/master/ImPoeTrade.user.js)
