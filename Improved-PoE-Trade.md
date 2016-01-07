@@ -10,6 +10,8 @@ At the moment the UserScript adds small buttons to the search results of popular
 ## What does it actually do?
 It uses Javascript to hide certain parts of the original HTML-template. No data will be removed.
 
+Version 0.9 includes a shopping bag which stores items to your localstorage. Shopping bag doesn't support normal poe.trade sorting.
+
 ## Requirements
 Userscript extension for your browser. I'm using Tampermonkey.
 
