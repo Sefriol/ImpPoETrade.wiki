@@ -18,3 +18,8 @@ Userscript extension for your browser. I'm using Tampermonkey.
 If you meet the requirements you can just install this script by using this link:
 
 [https://github.com/Sefriol/ImpPoETrade/raw/master/ImPoeTrade.user.js](https://github.com/Sefriol/ImpPoETrade/raw/master/ImPoeTrade.user.js)
+
+##Change Log
+I try to keep my commit history as clean as possible, changes made to the code can be found in the commit message.
+Commit history can be found here:
+[https://github.com/Sefriol/ImpPoETrade/commits/master](https://github.com/Sefriol/ImpPoETrade/commits/master)
